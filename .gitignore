@@ -1,0 +1,23 @@
+# ─── LLM / AI Agent directories ─────────────────────────────────────────────
+.agent/
+.agents/
+.aider*
+.cursor/
+.continue/
+.codeium/
+.copilot/
+.github/copilot-instructions.md
+
+# ─── OS ───────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ─── Editor ───────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ─── Logs & temp ──────────────────────────────────────────────────────────────
+*.log
+tmp/
